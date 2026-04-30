@@ -84,7 +84,7 @@ Do not do these without first updating `.ai/decisions.md`.
    `.ai/context.md`, or `docs/`.
 5. **Offline still works?** If you added a network call, you broke
    the app. Either remove it or update the precache.
-6. **Bundle budget intact?** `pnpm build` reports size; check you didn't
+6. **Bundle budget intact?** `npm run build` reports size; check you didn't
    blow past 100 KB gzipped initial JS.
 7. **Diff minimal?** No drive-by renames, no unrelated formatting.
 8. **Removed what you replaced?** No dead code, no commented-out blocks.

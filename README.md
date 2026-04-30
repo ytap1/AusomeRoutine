@@ -38,12 +38,11 @@ See [docs/workflow.md](./docs/workflow.md) for the full working model.
 > placeholder for the canonical commands.
 
 ```bash
-# Once scaffolded:
-pnpm install
-pnpm dev          # local dev server with HMR
-pnpm build        # production build into dist/
-pnpm preview      # serve the production build locally
-pnpm test         # run Vitest
+npm install
+npm run dev       # local dev server with HMR
+npm run build     # production build into dist/
+npm run preview   # serve the production build locally
+npm test          # run Vitest
 ```
 
 ## What Works

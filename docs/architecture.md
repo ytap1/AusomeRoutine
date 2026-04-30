@@ -38,7 +38,7 @@ AusomeRoutine/
 ├── index.html                # (TBD)
 ├── vite.config.ts            # (TBD) vite-plugin-pwa configured here
 ├── package.json              # (TBD)
-├── pnpm-lock.yaml            # (TBD)
+├── package-lock.json         # (TBD)
 ├── tsconfig.json             # (TBD)
 ├── .gitignore
 ├── CHANGELOG.md
@@ -124,7 +124,7 @@ Schema details and migration steps belong in `src/storage/README.md`
 
 Verification happens in three places:
 
-- **Local** — `pnpm dev` for HMR feedback; `pnpm preview` for the
+- **Local** — `npm run dev` for HMR feedback; `npm run preview` for the
   production build.
 - **CI** — lint, type-check, Vitest on every PR.
 - **Deployed preview** — install the PWA from the GitHub Pages URL,

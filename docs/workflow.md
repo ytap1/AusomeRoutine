@@ -8,8 +8,8 @@ this file, this file wins.
 - **Devices:** laptop with full CLI access.
 - **Editor:** Claude Code (CLI) for AI-assisted edits; any editor for
   manual ones.
-- **Package manager:** pnpm (chosen with the Vite stack — see ADR-0002).
-- **Localhost:** yes — `pnpm dev` runs Vite's dev server. Verify in a
+- **Package manager:** npm (ships with Node; zero-install).
+- **Localhost:** yes — `npm run dev` runs Vite's dev server. Verify in a
   real browser before pushing.
 
 ## Branching
@@ -28,12 +28,12 @@ See [ADR-0001](../.ai/decisions.md) for rationale.
 
 Before merging any PR to `main`:
 
-1. `pnpm test` passes locally.
-2. `pnpm build` succeeds and reports bundle size within budget
+1. `npm test` passes locally.
+2. `npm run build` succeeds and reports bundle size within budget
    (see `.ai/conventions.md` → Performance budget).
 3. `/review` (Claude Code skill) run on the diff; blocking issues
    resolved.
-4. Manual spot-check on `pnpm preview` build — install the PWA, go
+4. Manual spot-check on `npm run preview` build — install the PWA, go
    offline, exercise each touched routine.
 5. Accessibility spot-check — keyboard-only navigation through the
    touched flow; screen reader sanity-check on at least one screen.
@@ -52,7 +52,7 @@ Before merging any PR to `main`:
 
 Before declaring a change done:
 
-1. **Local** — dev server, then production build via `pnpm preview`.
+1. **Local** — dev server, then production build via `npm run preview`.
 2. **CI** — lint, type-check, tests on the PR.
 3. **Deployed preview** — install the PWA from the live URL, exercise
    the touched flow, then go offline and exercise it again.
