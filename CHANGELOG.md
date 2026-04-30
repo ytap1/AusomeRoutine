@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to {{PROJECT_NAME}} will be documented here.
+All notable changes to AusomeRoutine will be documented here.
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning: [SemVer](https://semver.org/spec/v2.0.0.html).
@@ -10,15 +10,19 @@ Categories: **Added**, **Changed**, **Deprecated**, **Removed**, **Fixed**, **Se
 ## [Unreleased]
 
 ### Added
-- (nothing yet)
+- Project scaffold: filled `.ai/`, `docs/`, `README.md` with AusomeRoutine
+  details (problem, user, success criteria, constraints).
+- ADR-0002: Vite + vanilla TypeScript + vite-plugin-pwa.
+- ADR-0003: zero-cost-forever constraint.
 
 ### Changed
-- (nothing yet)
+- README.md rewritten — removed stale iPad/Safari/GitHub-web workflow
+  language; reflects laptop + CLI workflow.
 
 ### Fixed
 - (nothing yet)
 
-## [0.1.0] — {{CURRENT_DATE}}
+## [0.1.0] — 2026-04-30
 
 Initial scaffold. No runtime code — establishes the docs and structure
 Claude Code needs to work effectively in this repo.
@@ -30,5 +34,5 @@ Claude Code needs to work effectively in this repo.
 - `README.md`, `docs/workflow.md`, `docs/architecture.md`.
 - `.gitignore`, `CHANGELOG.md`.
 
-[Unreleased]: https://github.com/<org>/{{PROJECT_NAME}}/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/<org>/{{PROJECT_NAME}}/releases/tag/v0.1.0
+[Unreleased]: https://github.com/ytap1/AusomeRoutine/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/ytap1/AusomeRoutine/releases/tag/v0.1.0

@@ -1,4 +1,4 @@
-# Metrics: {{PROJECT_NAME}}
+# Metrics: AusomeRoutine
 
 Track AI-assisted work so later you can tell what actually helped.
 Add a row per meaningful session ("meaningful" = code shipped, not
@@ -15,16 +15,16 @@ Add a row per meaningful session ("meaningful" = code shipped, not
 
 ## Log
 
-| Date             | Feature                  | Sessions | Tokens | Bugs Found | Notes                                |
-|------------------|--------------------------|----------|--------|------------|--------------------------------------|
-| {{CURRENT_DATE}} | repo scaffolding (.ai/*) | 1        | ~12k   | 0          | Initial template. No app code yet.   |
+| Date       | Feature                  | Sessions | Tokens | Bugs Found | Notes                                                |
+|------------|--------------------------|----------|--------|------------|------------------------------------------------------|
+| 2026-04-30 | repo scaffolding (.ai/*) | 1        | ~15k   | 0          | Filled placeholders; ADR-0002 (stack), ADR-0003 (cost). |
 
 ## Rollups (update weekly)
 
-- **This week's sessions:** <n>
-- **Avg sessions per feature:** <n>
-- **Features shipped with zero follow-up bugs:** <n>
-- **Biggest time sink:** <one line>
+- **This week's sessions:** 1
+- **Avg sessions per feature:** 1
+- **Features shipped with zero follow-up bugs:** 1
+- **Biggest time sink:** n/a — scaffold only
 
 ## Prompts Worth Saving
 
