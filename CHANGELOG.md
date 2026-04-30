@@ -14,13 +14,29 @@ Categories: **Added**, **Changed**, **Deprecated**, **Removed**, **Fixed**, **Se
   details (problem, user, success criteria, constraints).
 - ADR-0002: Vite + vanilla TypeScript + vite-plugin-pwa.
 - ADR-0003: zero-cost-forever constraint.
+- Working Vite + TypeScript + vite-plugin-pwa scaffold:
+  `package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`,
+  `src/main.ts`, `src/styles.css`.
+- Placeholder SVG PWA icons in `public/icons/` (PNG follow-up needed).
+- GitHub Actions deploy workflow (`.github/workflows/deploy.yml`)
+  building and publishing to GitHub Pages on push to `main`.
+- `package-lock.json` for deterministic installs.
 
 ### Changed
 - README.md rewritten — removed stale iPad/Safari/GitHub-web workflow
   language; reflects laptop + CLI workflow.
+- Switched documented package manager from `pnpm` to `npm` (already
+  installed with Node; zero side-quest).
+- `.gitignore` extended for `dev-dist/`, `.vite/`, `*.tsbuildinfo`.
 
 ### Fixed
 - (nothing yet)
+
+### Known follow-ups
+- Replace placeholder SVG icons with proper PNG icons (192/512/maskable)
+  for full iOS/Android install support.
+- Configure GitHub Pages source to "GitHub Actions" in repo Settings →
+  Pages before first deploy will succeed.
 
 ## [0.1.0] — 2026-04-30
 

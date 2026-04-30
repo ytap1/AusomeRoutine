@@ -32,6 +32,9 @@ venv/
 # Build output
 dist/
 build/
+dev-dist/
+.vite/
+*.tsbuildinfo
 *.egg-info/
 
 # Logs / coverage
